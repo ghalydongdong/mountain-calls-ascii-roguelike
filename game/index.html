@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When the Mountain Calls — ASCII Roguelike</title>
+<style>
+body{margin:0;background:#0b1020;color:#e8e4d8;font-family:ui-monospace,Menlo,Consolas,monospace}
+#wrap{display:flex;gap:18px;padding:18px;box-sizing:border-box;max-width:1280px;margin:auto}
+#map{font-size:26px;line-height:1.08;letter-spacing:2px;background:#101830;border:2px solid #5b7db1;border-radius:10px;padding:14px;margin:0;white-space:pre}
+#panel{flex:1;min-width:300px;background:#141c33;border:2px solid #5b7db1;border-radius:10px;padding:16px;font-size:16px;line-height:1.45}
+h1{font-size:24px;margin:0 0 8px;color:#ffd97a} b{color:#9fd0ff} .warn{color:#ff9d7a} .good{color:#9fe8a9}
+#log{border-top:1px solid #3c4c73;margin-top:10px;padding-top:8px;min-height:96px}
+small{color:#aab6cc}
+</style></head><body>
+<div id="wrap"><pre id="map" aria-label="ASCII mountain pass map"></pre><aside id="panel"></aside></div>
+<script type="module" src="./src/main.js"></script>
+</body></html>
